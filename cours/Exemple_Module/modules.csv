@@ -1,0 +1,25 @@
+module,groupe,enseignant,type,seances_par_semaine,equipements_requis
+Programmation Python,GI-G1,Benali,Cours,1,
+Programmation Python,GI-G1,Benali,TP,1,ordinateurs
+Bases de données,GI-G1,Alaoui,TD,1,None
+Modélisation UML,GI-G1,Idrissi,Cours,1,video
+Programmation Python,GI-G2,Benali,Cours,1,
+Programmation Python,GI-G2,Benali,TP,1,ordinateurs
+Bases de données,GI-G2,Alaoui,TD,1,
+Modélisation UML,GI-G2,Idrissi,Cours,1,video
+Statistiques,ID-G1,Tazi,Cours,2,video
+Programmation Python,ID-G1,Benali,TP,1,ordinateurs
+Bases de données,ID-G1,Alaoui,TP,1,ordinateurs
+Anglais,ID-G1,Fassi,TD,1,
+Statistiques,ID-G2,Tazi,Cours,2,video
+Programmation Python,ID-G2,Benali,TP,1,ordinateurs
+Bases de données,ID-G2,Alaoui,TP,1,ordinateurs
+Anglais,ID-G2,Fassi,TD,1,
+Analyse numérique,MA-G1,Amrani,Cours,2,video
+Optimisation,MA-G1,Berrada,Cours,1,
+Processus stochastiques,MA-G1,Chraibi,TD,1,
+Anglais scientifique,MA-G1,Fassi,TD,1,
+Analyse numérique,MA-G2,Amrani,Cours,2,video
+Optimisation,MA-G2,Berrada,Cours,1,
+Processus stochastiques,MA-G2,Chraibi,TD,1,
+Anglais scientifique,MA-G2,Fassi,TD,1,

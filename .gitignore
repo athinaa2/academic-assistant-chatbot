@@ -1,0 +1,4 @@
+.env
+base_vectorielle/
+__pycache__/
+cours/*/*.pdf
